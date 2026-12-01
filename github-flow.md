@@ -2,7 +2,7 @@
 
 O GitHub Flow é o caminho que a gente segue para uma mudança chegar à versão final sem dar dor de cabeça.
 
-1. Atualiza a main.
+1. Puxa as últimas mudanças da main antes de começar.
 2. Cria um branch com um nome que diga o que você vai fazer.
 3. Faz as mudanças e registra com commits pequenos e claros.
 4. Envia o branch e abre um Pull Request pedindo revisão de um colega.

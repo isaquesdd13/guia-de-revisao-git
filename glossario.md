@@ -8,5 +8,5 @@ Antes dos termos, uma diferença importante: o Git é o programa que controla as
 - **Commit:** um registro de mudança, com uma mensagem explicando o que foi feito.
 - **Branch:** uma linha paralela de trabalho, para mexer sem bagunçar a versão principal.
 - **Main:** a versão principal do projeto, onde fica o que já foi aprovado.
-- **Merge:** a junção de um branch com a main.
+- **Merge:** juntar as mudanças de um branch na main.
 - **Pull Request (PR):** um pedido para juntar um branch à main, para alguém revisar antes.
